@@ -1,0 +1,19 @@
+{
+  "name": "God Emperor Head",
+  "tagline": "Outwitted by your own forehead.",
+  "image": "god_emperor.png",
+  "hp": 90,
+  "speed": 90,
+  "height": 270,
+  "movement": "teleport",
+  "attack": "minis",
+  "attack_rate": 1.0,
+  "jaw": { "left": 0.21, "top": 0.52, "right": 0.56, "bottom": 0.69 },
+  "hinge": "right",
+  "eyes": [[0.25, 0.29], [0.41, 0.29]],
+  "eye_size": 0.04,
+  "eye_style": "none",
+  "outline": "#ff2bd6",
+  "shot_color": "#ff8a3d",
+  "enraged": { "movement": "orbit", "attack": "spray", "speed_mult": 1.4, "attack_rate_mult": 1.7 }
+}
