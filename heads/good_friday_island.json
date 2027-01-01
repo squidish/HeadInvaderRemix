@@ -1,0 +1,19 @@
+{
+  "name": "Good Friday Island",
+  "tagline": "Has been staring at the sea for 800 years. Now it's staring at you.",
+  "image": "good_friday_island.png",
+  "hp": 110,
+  "speed": 80,
+  "height": 280,
+  "movement": "sine",
+  "attack": "rain",
+  "attack_rate": 0.9,
+  "jaw": { "left": 0.47, "top": 0.61, "right": 0.97, "bottom": 0.84 },
+  "hinge": "left",
+  "eyes": [[0.52, 0.28], [0.84, 0.28]],
+  "eye_size": 0.075,
+  "eye_style": "googly",
+  "outline": "#7dff6a",
+  "shot_color": "#b7c4b0",
+  "enraged": { "movement": "dive", "attack": "laser", "speed_mult": 1.3, "attack_rate_mult": 1.4 }
+}
